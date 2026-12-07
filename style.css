@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background-color: #f2f7f8;
+}
+
+header {
+    background-color: #087e8b;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a, header a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.hero {
+    background: linear-gradient(120deg, #087e8b, #45b7a8);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+}
+
+.hero p {
+    margin: 20px;
+}
+
+.btn, button {
+    background-color: orange;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.content {
+    text-align: center;
+    padding: 40px;
+}
+
+.places {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    margin: 15px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #aaa;
+}
+
+.card h2, .card h3 {
+    color: #087e8b;
+    margin-bottom: 15px;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px;
+}
+
+footer {
+    background: #087e8b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
